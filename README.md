@@ -1,5 +1,14 @@
 # hive-blender
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-blender.svg)](https://clojars.org/io.github.hive-agi/hive-blender)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-blender)](https://cljdoc.org/d/io.github.hive-agi/hive-blender/CURRENT)
+[![release](https://github.com/hive-agi/hive-blender/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-blender/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 An agent can inspect a Blender scene, capture its viewport, and run guarded Blender commands through hive's loopback tool.
 
 ![Amber hexagonal slabs and luminous rings in the Blender viewport](docs/showcase/stage-4.png)
